@@ -1,0 +1,10 @@
+# Binaries
+lsp-bench
+*.exe
+
+# Test artifacts
+benchmark-*.json
+test-server-*
+
+# Go
+go.sum

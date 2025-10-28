@@ -1,0 +1,20 @@
+{
+  "projectDir": "~/projects/my-go-project",
+  "testFiles": [
+    {
+      "path": "main.go",
+      "positions": {
+        "hover": {"line": 12, "character": 6},
+        "completion": {"line": 18, "character": 10},
+        "definition": {"line": 22, "character": 15}
+      }
+    },
+    {
+      "path": "pkg/server/server.go",
+      "positions": {
+        "hover": {"line": 30, "character": 8},
+        "completion": {"line": 45, "character": 12}
+      }
+    }
+  ]
+}

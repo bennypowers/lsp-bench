@@ -1,0 +1,13 @@
+{
+  "projectDir": "~/path/to/design-tokens-project",
+  "testFiles": [
+    {
+      "path": "tokens.css",
+      "positions": {
+        "hover": {"line": 2, "character": 4},
+        "completion": {"line": 8, "character": 16},
+        "definition": {"line": 8, "character": 16}
+      }
+    }
+  ]
+}

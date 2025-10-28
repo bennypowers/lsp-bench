@@ -1,0 +1,20 @@
+{
+  "projectDir": "~/projects/my-rust-project",
+  "testFiles": [
+    {
+      "path": "src/main.rs",
+      "positions": {
+        "hover": {"line": 8, "character": 10},
+        "completion": {"line": 15, "character": 12},
+        "definition": {"line": 20, "character": 8}
+      }
+    },
+    {
+      "path": "src/lib.rs",
+      "positions": {
+        "hover": {"line": 5, "character": 14},
+        "completion": {"line": 25, "character": 18}
+      }
+    }
+  ]
+}

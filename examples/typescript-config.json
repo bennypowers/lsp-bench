@@ -1,0 +1,20 @@
+{
+  "projectDir": "~/projects/my-typescript-project",
+  "testFiles": [
+    {
+      "path": "src/index.ts",
+      "positions": {
+        "hover": {"line": 10, "character": 8},
+        "completion": {"line": 15, "character": 5},
+        "definition": {"line": 20, "character": 12}
+      }
+    },
+    {
+      "path": "src/components/Button.tsx",
+      "positions": {
+        "hover": {"line": 5, "character": 10},
+        "completion": {"line": 12, "character": 8}
+      }
+    }
+  ]
+}
